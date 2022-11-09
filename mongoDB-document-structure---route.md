@@ -7,6 +7,7 @@ spot: 'Falkenstein' // needs to be id tough because spot names can have duplicat
 location: ['Sektor Falkensteiner Riss'] // usually spots have multiple sections that can have subsections and so on
 grade: '5a' // stored as french but can be translated to other scales
 rating: 5 // 5 out of 5
+pitches: ['1', '2', '3'] // again ids
 description: 'good holds, first clip pretty high, nice rest in corner before crux, book is 3m below to the left of the mid-wall anchor'
 ascend: 'flash' // can be onsight, flash, redpoint, done or bailed 
 }
