@@ -15,5 +15,3 @@ description: 'good holds, first clip pretty high, nice rest in corner before cru
 ascend: 'flash' // onsight, flash, redpoint, done or bailed 
 }
 ```
-
-aside from spot id ẃe might want to redundantly also save the spot name just so we don't need to query for it
