@@ -8,7 +8,7 @@ grade: '5a' // stored as french but can be translated to other scales
 rating: 5 // 5 out of 5
 length: 80 // m
 rappel_length: 27 // m
-pitches: [PitchObject] // again ids
+pitches: [PitchObject]
 comments: ['good holds, first clip pretty high, nice rest in corner before crux, book is 3m below to the left of the mid-wall anchor']
 }
 ```
