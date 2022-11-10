@@ -8,7 +8,7 @@ country: 'Germany',
 location: ['Thüringen', 'Thüringer_Wald'], // later entries are more details
 routes: [RouteObject], // see Route Object wiki page (link below) 
 rating: 4, // out of 5; 
-description: 'Great spot close to a lake with solid holds but kindof hard to reach.',
+comments: [],
 family_friendly: 4, // out of 5
 distance_parking: 120, // minutes
 distance_public_transport: 120 // minutes
