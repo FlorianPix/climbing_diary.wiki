@@ -5,12 +5,14 @@ date: ISODate("2022-10-08"),
 name: 'Falkenstein',
 coordinates: [-73.856077, 40.848447], // longitude, latitude
 country: 'Germany',
-location: ['Thüringen', 'Thüringer_Wald'] // later entries are more details
-routes: ['Falkensteiner_Riss-Germany-Thüringen-Thüringer_Wald'] // probably ids
-rating: 4 // 4 out of 5
-description: 'Great spot close to a lake with solid holds but kindof hard to reach.'
-children_friendly: true,
-close_parking: false,
-camping_nearby: true
+location: ['Thüringen', 'Thüringer_Wald'], // later entries are more details
+routes: [RouteObject], // see Route Object wiki page (link below) 
+rating: 4, // out of 5; 
+description: 'Great spot close to a lake with solid holds but kindof hard to reach.',
+family_friendly: 4, // out of 5
+distance_parking: 120, // minutes
+distance_public_transport: 120 // minutes
 }
 ```
+
+[RouteObject](https://github.com/FlorianPix/climbing_diary/wiki/mongoDB-document-structure-route)
